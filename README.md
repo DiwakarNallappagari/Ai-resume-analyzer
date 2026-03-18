@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://img.icons8.com/external-flat-icons-inmotus-design/64/000000/external-artificial-intelligence-artificial-intelligence-flat-icons-inmotus-design-15.png" alt="AI Resume Analyzer Logo" width="80" />
 
-  # 🚀 AI Resume Analyzer
+  # AI Resume Analyzer
   
   **A full-stack MERN application powered by AI to optimize resumes, conduct mock interviews, and land dream jobs.**
   
@@ -16,25 +16,25 @@
 
 ---
 
-## 🌟 Overview
+##  Overview
 
 The **AI Resume Analyzer** is an intelligent, production-ready platform designed to help job seekers stand out. It analyzes resumes against job descriptions, identifies skill gaps, tests technical knowledge, and conducts rigorous AI-driven mock interviews. Built with a modern **React + Node.js** stack, it delivers a deeply interactive, seamless, and premium user experience.
 
 <br/>
 
-## ✨ Key Features
+##  Key Features
 
-- **🎯 ATS Score Matcher**: Upload your resume and job description to get a comprehensive compatibility score, missing keywords, and formatting feedback to beat Applicant Tracking Systems.
-- **🔍 Deep Resume Analyzer**: AI-driven analysis of your document identifying core strengths, weaknesses, and a refined learning roadmap.
-- **🏗️ Live Resume Builder**: Craft an optimal, ATS-friendly resume from scratch with live previews and a 1-click PDF download.
-- **✅ Resume Grammar Checker**: Detect passive language, weak words, hidden typos, and structural issues.
-- **🎤 AI Mock Interviews**: Dynamic, role-based technical mock interviews. Speak or type your answers and receive immediate, actionable AI feedback on your performance.
-- **📝 Technical Proficiency Quiz**: A smart, adaptive MCQ engine covering countless tech stacks and difficulties to assess your true technical depth.
-- **📈 Skill Gap Navigator**: Compare your current skills against your dream role and get a curated learning path.
+- ** ATS Score Matcher**: Upload your resume and job description to get a comprehensive compatibility score, missing keywords, and formatting feedback to beat Applicant Tracking Systems.
+- ** Deep Resume Analyzer**: AI-driven analysis of your document identifying core strengths, weaknesses, and a refined learning roadmap.
+- ** Live Resume Builder**: Craft an optimal, ATS-friendly resume from scratch with live previews and a 1-click PDF download.
+- ** Resume Grammar Checker**: Detect passive language, weak words, hidden typos, and structural issues.
+- ** AI Mock Interviews**: Dynamic, role-based technical mock interviews. Speak or type your answers and receive immediate, actionable AI feedback on your performance.
+- ** Technical Proficiency Quiz**: A smart, adaptive MCQ engine covering countless tech stacks and difficulties to assess your true technical depth.
+- ** Skill Gap Navigator**: Compare your current skills against your dream role and get a curated learning path.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+##  Tech Stack & Architecture
 
 | Category      | Technologies Used                                                                 |
 |---------------|-----------------------------------------------------------------------------------|
@@ -127,7 +127,7 @@ npm run dev
 
 ---
 
-## 🛣️ API Documentation Overview
+##  API Documentation Overview
 
 The backend uses structured RESTful principles. Here is a high-level overview:
 
@@ -153,7 +153,7 @@ The backend uses structured RESTful principles. Here is a high-level overview:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/your-username/ai-resume-analyzer/issues) if you want to contribute.
 
@@ -165,7 +165,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ---
 
-## 📄 License
+##  License
 
 This project is licensed under the **MIT License**.
 
