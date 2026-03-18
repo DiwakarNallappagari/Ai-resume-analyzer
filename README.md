@@ -46,7 +46,7 @@ The **AI Resume Analyzer** is an intelligent, production-ready platform designed
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -107,7 +107,7 @@ VITE_API_URL=http://localhost:5000/api
 ```
 </details>
 
-### 4. Fire It Up 🔥
+### 4. Fire It Up 
 
 We use `concurrently` (if configured in a root `package.json`), or simply run the two commands in separate terminal windows:
 
@@ -143,7 +143,7 @@ The backend uses structured RESTful principles. Here is a high-level overview:
 
 ---
 
-## 🔒 Security & Best Practices
+##  Security & Best Practices
 
 - **Zero-Knowledge Passwords:** User credentials hashed mathematically via `bcryptjs` (salt rounds: 12).
 - **Stateless Auth:** Handled securely through short-lived JWT signatures.
@@ -170,5 +170,5 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 This project is licensed under the **MIT License**.
 
 <div align="center">
-  <p>Made with ❤️ by an AI Enthusiast</p>
+  <p>Made with  by an AI Enthusiast</p>
 </div>
