@@ -1,9 +1,24 @@
 <div align="center">
   <img src="https://img.icons8.com/external-flat-icons-inmotus-design/64/000000/external-artificial-intelligence-artificial-intelligence-flat-icons-inmotus-design-15.png" alt="AI Resume Analyzer Logo" width="80" />
+# AI Resume Analyzer
 
-  # AI Resume Analyzer
-  
-  **A full-stack MERN application powered by AI to optimize resumes, conduct mock interviews, and land dream jobs.**
+![Banner](images/banner.png)
+
+   
+
+💡 AI-powered platform for resume optimization, ATS scoring, and mock interviews using MERN + Gemini AI  
+
+---
+
+## ⚡ Key Highlights
+
+- 🤖 AI-driven resume analysis & job matching  
+- 📊 ATS score with keyword optimization  
+- 🎯 Skill gap detection & learning roadmap  
+- 🧠 AI mock interviews with feedback  
+- 📄 Live resume builder with PDF export  
+
+---
   
   [![React](https://img.shields.io/badge/React-18.x-blue.svg?style=for-the-badge&logo=react)](https://reactjs.org/)
   [![Vite](https://img.shields.io/badge/Vite-latest-646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
