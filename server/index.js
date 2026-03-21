@@ -102,9 +102,7 @@ const connectDB = async () => {
 const PORT = process.env.PORT || 5000;
 
 connectDB().then(() => {
-
-  app.listen(PORT, () => {
-
+  const server = app.listen(PORT, () => {
     const backendURL = `http://localhost:${PORT}`;
     const frontendURL = process.env.CLIENT_URL || "http://localhost:5173";
 
@@ -115,7 +113,13 @@ connectDB().then(() => {
     console.log(`⚙️ Backend  : ${backendURL}`);
     console.log(`📡 Environment : ${process.env.NODE_ENV || "development"}`);
     console.log("=================================\n");
-
   });
 
+  server.on('error', (err) => {
+    if (err.code === 'EADDRINUSE') {
+      console.error(`❌ Port ${PORT} is already in use. Please stop the other process and try again.`);
+    } else {
+      console.error('❌ Server error:', err.message);
+    }
+  });
 });
